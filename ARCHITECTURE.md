@@ -53,6 +53,7 @@ flowchart TD
 - **`f1red` (`#E60000`) & `f1redBright` (`#FF1A1A`)**: Primary Formula 1 crimson accent for active indicators, tachometers, and primary CTAs.
 - **`amberGlow` (`#FF9900`)**: Secondary telemetry accent used for Hackathon deployments, LeetCode badges, and STEM Coach metrics.
 - **`#10B981` (Emerald)**: Used for online status indicators, CodeChef badges, and DoubtDesk 30+ FPS WASM status readouts.
+- **`#22D3EE` (Cyan)**: Used for HackerRank badges and profile telemetry accents.
 
 ### 3.2 Typography
 - **Display / Headers (`font-rajdhani`)**: *Rajdhani* (600/700 uppercase) for high-contrast motorsport telemetry titles.
@@ -83,10 +84,10 @@ Split into a 12-column responsive grid (`lg:grid-cols-12`):
    - **Hero Header**: Status pill (`F1 PIT-LANE PRECISION | STATUS: BUILD READY`), 12.5k RPM scanner bar, headline, and grounded sub-headline (*"CS undergraduate at GVP College of Engineering building at the edge of systems engineering, Linux workflows, and practical AI automation."*).
    - **CTA & Social Bar**:
      - Primary button: **`Explore Engineering Work`** (`onclick="triggerEngineeringTelemetryDeck()"`).
-     - Direct profile badges with inline SVG symbols: **GitHub** (`revanthbandaru54-arch`), **LinkedIn** (`revanth-bandaru-470876432`), **LeetCode** (`revanthbandaru54`), and **CodeChef** (`husk_calm_81`).
+     - Direct profile badges with inline SVG symbols: **GitHub** (`revanthbandaru54-arch`), **LinkedIn** (`revanth-bandaru-470876432`), **LeetCode** (`revanthbandaru54`), **CodeChef** (`husk_calm_81`), and **HackerRank** (`revanthbandaru54`).
    - **Interactive Engineering Workbench (`#engineeringWorkDeck`)**:
      - Controlled by `switchWorkbenchTab(tabKey)` with 3 sub-panels:
-       - **`#deckPanel-cp` (`01 // DSA & CP ARENA`)**: Interactive cards for **LeetCode** and **CodeChef**.
+       - **`#deckPanel-cp` (`01 // DSA & CP ARENA`)**: Interactive cards for **LeetCode**, **CodeChef**, and **HackerRank**.
        - **`#deckPanel-systems` (`02 // PIPELINE BENCH`)**: Side-by-side pipeline cards for **DhwaniDrishti** and **DistroAI** with deep links to the live ISL lab and ERP architecture diagram.
        - **`#deckPanel-sim` (`03 // COMPLEXITY LAB`)**: Kernel trace for `C++20 STL Priority Graph & Sliding Window` (`TIME: O(E log V) | ZERO ALLOC`).
    - **Bottom Quick-Route Telemetry Gauges**: 4 gauge cards routing directly to `Skills` (`C++ & Python`, `Local LLM Dev`, `Linux Workflow`) and `About` (`Visakhapatnam`).
