@@ -88,14 +88,14 @@ Split into a 12-column responsive grid (`lg:grid-cols-12`):
    - **Interactive Engineering Workbench (`#engineeringWorkDeck`)**:
      - Controlled by `switchWorkbenchTab(tabKey)` with 3 sub-panels:
        - **`#deckPanel-cp` (`01 // DSA & CP ARENA`)**: Interactive cards for **LeetCode**, **CodeChef**, and **HackerRank**.
-       - **`#deckPanel-systems` (`02 // PIPELINE BENCH`)**: Side-by-side pipeline cards for **DhwaniDrishti** and **DistroAI** with deep links to the live ISL lab and ERP architecture diagram.
+       - **`#deckPanel-systems` (`02 // PIPELINE BENCH`)**: Pipeline cards for **DhwaniDrishti**, **DistroAI**, and **WiggyAssi** with deep links to the live ISL lab, ERP architecture diagram, and Electron desktop pipeline.
        - **`#deckPanel-sim` (`03 // COMPLEXITY LAB`)**: Kernel trace for `C++20 STL Priority Graph & Sliding Window` (`TIME: O(E log V) | ZERO ALLOC`).
    - **Bottom Quick-Route Telemetry Gauges**: 4 gauge cards routing directly to `Skills` (`C++ & Python`, `Local LLM Dev`, `Linux Workflow`) and `About` (`Visakhapatnam`).
 
 2. **Right Column (`lg:col-span-5`) — Interactive Telemetry Console (`#telemetryProjectConsole`)**:
    - **Category Filter Pills**: `ALL` (`#filterBtn-all`), `AI AUTOMATION` (`#filterBtn-ai`), and `SYSTEMS` (`#filterBtn-systems`) controlled by `filterProjects(category)`.
    - **Telemetry Tab Bar**: Switches between:
-     - **`ACTIVE PROJECTS` (`#tabBtn-projects` / `#panel-projects`)**: Displays **DistroAI** (Whisper Speech-to-Text, Predictive Analytics, Automated Invoicing) and an expandable 3-stage architecture diagram (`#archDiagramDistro`) toggled via `toggleDistroArch()`.
+     - **`ACTIVE PROJECTS` (`#tabBtn-projects` / `#panel-projects`)**: Displays **WiggyAssi** (`#cardWiggyAssi`, standalone Windows 3D voice AI desktop assistant with expandable multi-process diagram `#archDiagramWiggy` toggled via `toggleWiggyArch()`) and **DistroAI** (Whisper Speech-to-Text, Predictive Analytics, Automated Invoicing) with an expandable 3-stage architecture diagram (`#archDiagramDistro`) toggled via `toggleDistroArch()`.
      - **`HACKATHON BUILDS` (`#tabBtn-hackathons` / `#panel-hackathons`)**: Displays **DhwaniDrishti** (Top 10 Finalist, 24H Sprint) with its 3 core pillars, metrics (`543-Pt @ 30+ FPS`, `48-Bone 3D + DTW`), and an **"Open Live ISL Lab"** button routing to `#view-hackathons`.
 
 ---
@@ -138,7 +138,7 @@ flowchart LR
 - **Pilot Header & Engineering Philosophy (`lg:col-span-7`)**:
   - Displays `revanth.jpg` avatar and framed portrait card (`REVANTH // GVPCE CSE`).
   - Academic metadata badges: `B.Tech CSE (DEPT: CSE)`, `GVPCE Visakhapatnam`, and `BATCH: 2k26 - 2k30`.
-  - **Milestone Telemetry Timeline**: `2k26 - PRESENT` (B.Tech in CSE at GVPCE), `2k26 (OVERNIGHT SPRINT)` (Top 10 Finalist — GVPIHLR Hackathon with DhwaniDrishti), and `CONTINUOUS DEVELOPMENT` (Local AI Orchestration & DistroAI R&D).
+  - **Milestone Telemetry Timeline**: `2k26 - PRESENT` (B.Tech in CSE at GVPCE), `2k26 (OVERNIGHT SPRINT)` (Top 10 Finalist — GVPIHLR Hackathon with DhwaniDrishti), `2k26 // SHIPPED BUILD` (WiggyAssi standalone Windows 3D AI assistant), and `CONTINUOUS DEVELOPMENT` (Local AI Orchestration & DistroAI R&D).
 - **Interactive Arch Linux Zsh Terminal (`lg:col-span-5`)**:
   - Controlled by `runTerminalCmd(cmdKey)` in `app.js`.
   - Supports `--stack` (`#termBtn-stack`, default active) and `--socials` (`#termBtn-socials`), dynamically updating `#termActiveCmd`, `#termDynamicOutput`, and the active button highlight classes.
@@ -163,6 +163,7 @@ flowchart LR
   - `switchMainView(viewName)`: Toggles `.view-active` / `.view-hidden` across the 4 main views, updates desktop/mobile nav buttons, and updates `#gearDisplayFooter` (`GEAR 1` to `GEAR 4`).
   - `switchTelemetryTab(tabKey)`: Switches the homepage console between `ACTIVE PROJECTS` (`#panel-projects`) and `HACKATHON BUILDS` (`#panel-hackathons`).
   - `filterProjects(category)`: Filters the homepage console by `'all'`, `'ai'`, or `'systems'`.
+  - `toggleWiggyArch(forceOpen)`: Toggles `#archDiagramWiggy` inside `#cardWiggyAssi` (and scrolls into view on mobile when `forceOpen` is true).
   - `triggerEngineeringTelemetryDeck()`: Cycles through the 3 Engineering Workbench tabs (`systems`, `sim`, `cp`), expands the DistroAI architecture diagram, and pulses `#engineeringWorkDeck`.
   - `switchWorkbenchTab(tabKey)`: Switches between `#deckPanel-cp`, `#deckPanel-systems`, and `#deckPanel-sim`.
 - **DhwaniDrishti Engine**:
