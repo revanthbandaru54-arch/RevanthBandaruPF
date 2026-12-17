@@ -14,7 +14,7 @@ An interactive Formula 1 Pit-Lane Telemetry portfolio website built for **Bandar
   - Carbon-fiber diagonal weave background (`.carbon-bg`), animated 6-second perspective speed grid (`.speed-grid`), smoked titanium glass cards (`.smoked-glass`, `.smoked-card`), and F1 crimson (`#E60000`) & amber (`#FF9900`) accents.
 - **4-View Single-Page Architecture**:
   1. **Projects & Hero (`#view-projects`)**:
-     - Interactive **Engineering Workbench & DSA Telemetry Deck** featuring **LeetCode** (`u/revanthbandaru54`), **CodeChef** (`husk_calm_81`), live system pipeline benchmarks, and the `C++20 STL Priority Graph` complexity trace.
+     - Interactive **Engineering Workbench & DSA Telemetry Deck** featuring **LeetCode** (`u/revanthbandaru54`), **CodeChef** (`husk_calm_81`), **HackerRank** (`revanthbandaru54`), live system pipeline benchmarks, and the `C++20 STL Priority Graph` complexity trace.
      - Tabbed F1 Telemetry Console separating **ACTIVE PROJECTS** (**DistroAI** automated voice-to-ERP wholesale pipeline) and **HACKATHON BUILDS** (**DhwaniDrishti** Top 10 Finalist build).
   2. **Skills Diagnostic Bench (`#view-skills`)**:
      - ECU competency readouts across `MOD 01` (*Systems & Low-Level*), `MOD 02` (*AI & Automation*), and `MOD 03` (*Tooling & Infrastructure*).
@@ -78,4 +78,5 @@ Then visit `http://localhost:8080`.
 - **LinkedIn**: [linkedin.com/in/revanth-bandaru-470876432](https://www.linkedin.com/in/revanth-bandaru-470876432/)
 - **LeetCode**: [leetcode.com/u/revanthbandaru54](https://leetcode.com/u/revanthbandaru54/)
 - **CodeChef**: [codechef.com/users/husk_calm_81](https://www.codechef.com/users/husk_calm_81)
+- **HackerRank**: [hackerrank.com/profile/revanthbandaru54](https://www.hackerrank.com/profile/revanthbandaru54)
 
