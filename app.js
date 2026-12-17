@@ -1269,7 +1269,7 @@ const ALGO_TRACES = [
   {
     title: 'KERNEL: C++20 STL Priority Graph & Sliding Window',
     complexity: 'TIME: O(E log V) | ZERO ALLOC',
-    desc: 'Cache-friendly adjacency vectors and monotonic deque structures used in competitive programming sprints on LeetCode and CodeChef.',
+    desc: 'Cache-friendly adjacency vectors and monotonic deque structures used in competitive programming sprints on LeetCode, CodeChef, and HackerRank.',
     width: '92%',
   },
 ];
@@ -1385,6 +1385,7 @@ function runTerminalCmd(cmdKey) {
       <p>[+] GitHub: <a href="https://github.com/revanthbandaru54-arch" target="_blank" class="text-red-400 underline">github.com/revanthbandaru54-arch</a></p>
       <p>[+] LeetCode: <a href="https://leetcode.com/u/revanthbandaru54/" target="_blank" class="text-amber-400 underline">leetcode.com/u/revanthbandaru54</a></p>
       <p>[+] CodeChef: <a href="https://www.codechef.com/users/husk_calm_81" target="_blank" class="text-emerald-400 underline">codechef.com/users/husk_calm_81</a></p>
+      <p>[+] HackerRank: <a href="https://www.hackerrank.com/profile/revanthbandaru54" target="_blank" class="text-cyan-400 underline">hackerrank.com/profile/revanthbandaru54</a></p>
       <p>[+] LinkedIn: <a href="https://www.linkedin.com/in/revanth-bandaru-470876432/" target="_blank" class="text-gray-300 underline">linkedin.com/in/revanth-bandaru-470876432</a></p>
     `;
   }
