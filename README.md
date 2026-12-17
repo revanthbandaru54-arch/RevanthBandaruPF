@@ -15,7 +15,7 @@ An interactive Formula 1 Pit-Lane Telemetry portfolio website built for **Bandar
 - **4-View Single-Page Architecture**:
   1. **Projects & Hero (`#view-projects`)**:
      - Interactive **Engineering Workbench & DSA Telemetry Deck** featuring **LeetCode** (`u/revanthbandaru54`), **CodeChef** (`husk_calm_81`), **HackerRank** (`revanthbandaru54`), live system pipeline benchmarks, and the `C++20 STL Priority Graph` complexity trace.
-     - Tabbed F1 Telemetry Console separating **ACTIVE PROJECTS** (**DistroAI** automated voice-to-ERP wholesale pipeline) and **HACKATHON BUILDS** (**DhwaniDrishti** Top 10 Finalist build).
+     - Tabbed F1 Telemetry Console separating **ACTIVE PROJECTS** (**[WiggyAssi](https://github.com/revanthbandaru54-arch/WiggyAssi)** standalone Windows 3D voice AI assistant with offline Piper neural TTS, and **DistroAI** automated voice-to-ERP wholesale pipeline) and **HACKATHON BUILDS** (**DhwaniDrishti** Top 10 Finalist build).
   2. **Skills Diagnostic Bench (`#view-skills`)**:
      - ECU competency readouts across `MOD 01` (*Systems & Low-Level*), `MOD 02` (*AI & Automation*), and `MOD 03` (*Tooling & Infrastructure*).
   3. **Hackathons & Live ISL Sandbox (`#view-hackathons`)**:
