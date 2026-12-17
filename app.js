@@ -1252,6 +1252,25 @@ function toggleDistroArch() {
   }
 }
 
+function toggleWiggyArch(forceOpen = false) {
+  const diag = document.getElementById('archDiagramWiggy');
+  const btnText = document.getElementById('wiggyArchBtnText');
+  if (!diag) return;
+  if (forceOpen || diag.classList.contains('hidden')) {
+    diag.classList.remove('hidden');
+    if (btnText) btnText.textContent = 'Hide Architecture';
+    if (forceOpen) {
+      const card = document.getElementById('cardWiggyAssi');
+      if (card && window.innerWidth < 1024) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+  } else {
+    diag.classList.add('hidden');
+    if (btnText) btnText.textContent = 'View Architecture';
+  }
+}
+
 function toggleDhwaniArch() {
   const diag = document.getElementById('archDiagramDhwani');
   const btnText = document.getElementById('dhwaniArchBtnText');
